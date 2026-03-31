@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+triggered_state.json
+logs.txt
